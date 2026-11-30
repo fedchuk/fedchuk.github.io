@@ -29,12 +29,17 @@
 </head>
 <body>
 <h1>Spendix Privacy Policy</h1>
-<p class="updated">Last updated: November 12, 2026</p>
+<p class="updated">Last updated: November 30, 2026</p>
 
 <p>Spendix is a personal expense and budget tracker for Android, developed by Maksym Fedchuk. This policy explains what data the app handles and why.</p>
 
 <h2>Your financial data stays on your device</h2>
 <p>Spendix does not have accounts or its own server. Everything you enter — transactions, amounts, notes, categories, budgets, goals, your name and settings — is stored in the app’s local database on your device. A copy leaves your device only if you turn on Google Drive backup (see below), and then it goes to your own Google Drive. We do not receive, see or sell this data. The anonymous usage statistics described below never include it.</p>
+
+<h2>Debts and contacts</h2>
+<p>You can record debts — who owes you and whom you owe. To fill in a person quickly, you can tap the contacts button and pick one contact in the system contact picker. Spendix does not request the Contacts permission and cannot read your address book: the system gives the app only the name and phone number of the single contact you picked. That name and phone number are saved with the debt in the app’s local database on your device and are included in your Google Drive backup and CSV export like other debt data. They are never sent to the developer or to analytics.</p>
+<p>The <strong>Call</strong> and <strong>Message</strong> buttons only open your phone app or the system share sheet with a prepared text; Spendix does not make calls or send messages itself.</p>
+<p>Spendix Pro users with a due date set on a debt get reminders as local notifications created on the device. No data is sent anywhere to show them.</p>
 
 <h2>Exchange rates</h2>
 <p>When you enter an amount in a currency other than your main one, or change your main currency, the app downloads official exchange rates from the National Bank of Ukraine (<a href="https://bank.gov.ua">bank.gov.ua</a>). The request contains only a date. Like any web request, it reveals your IP address to that server. No personal or financial data is sent.</p>
@@ -68,7 +73,7 @@
 
 <h2>Google Drive backup</h2>
 <p>Spendix Pro users can turn on automatic backup in <strong>Profile → Data → Backup</strong>. When you do, the app asks for permission to use the hidden application data folder in your Google Drive (scope <code>drive.appdata</code>). This folder is visible only to Spendix and is not shown in your Drive files. The app cannot see or access any other files in your Drive.</p>
-<p>Once a day, and when you tap <strong>Back up now</strong>, the app uploads a file with your transactions, categories, quick amounts, goals, recurring payments and basic settings (currency, budget, theme, name and month start day) to that folder. The three most recent copies are kept and older ones are deleted. You can restore a copy on any phone signed in to the same Google account. The backup goes directly from your device to your Google Drive; the developer has no access to it.</p>
+<p>Once a day, and when you tap <strong>Back up now</strong>, the app uploads a file with your transactions, categories, quick amounts, goals, recurring payments, accounts, transfers, debts (including the contact names and phone numbers saved with them) and basic settings (currency, budget, theme, name and month start day) to that folder. The three most recent copies are kept and older ones are deleted. You can restore a copy on any phone signed in to the same Google account. The backup goes directly from your device to your Google Drive; the developer has no access to it.</p>
 <p>To stop backups, turn off automatic backup in the app. To delete the stored copies and revoke access, open your Google Account → Security → Third-party apps &amp; services → Spendix → Delete all connections, or in Google Drive go to Settings → Manage apps → Spendix → Delete hidden app data.</p>
 <p>Spendix’s use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Data from your Google Drive is used only to store and restore your Spendix backups and is never shared with anyone or used for advertising.</p>
 
