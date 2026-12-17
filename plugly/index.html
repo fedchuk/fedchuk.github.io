@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Plugly — EV Charging Map</title>
+    <meta name="description" content="Plugly shows electric vehicle charging stations on a map and keeps only the ones that fit your car. Android app built with Flutter.">
+    <link rel="icon" href="icon.png" type="image/png">
+    <style>
+        :root { color-scheme: light dark; }
+        body {
+            font-family: -apple-system, "Segoe UI", Inter, Roboto, sans-serif;
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 32px 20px 64px;
+            line-height: 1.6;
+            color: #1b1b1f;
+            background: #fafafb;
+        }
+        h1 { font-size: 28px; margin-bottom: 4px; }
+        h2 { font-size: 19px; margin-top: 32px; }
+        .tagline { color: #727276; margin-top: 0; }
+        .icon { width: 96px; height: 96px; border-radius: 22px; display: block; }
+        a { color: #1f6e96; }
+        ul { padding-left: 20px; }
+        .langs { margin: 0 0 24px; }
+        .langs a { margin-right: 12px; font-weight: 600; }
+        section + section { border-top: 1px solid #dedee3; margin-top: 48px; padding-top: 8px; }
+        @media (prefers-color-scheme: dark) {
+            body { color: #f2f2f5; background: #131316; }
+            .tagline { color: #a1a1a8; }
+            a { color: #7cc4ea; }
+            section + section { border-color: #2c2c33; }
+        }
+    </style>
+</head>
+<body>
+<p class="langs"><a href="#en">English</a><a href="#fr">Français</a><a href="#ru">Русский</a><a href="#uk">Українська</a></p>
+<img class="icon" src="icon.png" alt="Plugly icon" width="96" height="96">
+
+<section id="en" lang="en">
+  <h1>Plugly</h1>
+  <p class="tagline">EV charging map, filtered for your car</p>
+  <p>Plugly shows electric vehicle charging stations on a map and keeps only the ones that fit your car. Pick your car once and Plugly knows which connectors it takes. Filter by power and see how many stations match before you apply the filter.</p>
+  <ul>
+    <li>Map of charging stations with clustering, loaded as you move the map</li>
+    <li>Station details: connectors, power, cost, when the data was last updated</li>
+    <li>Directions with Google Maps or Waze, favorites, city and address search</li>
+    <li>Recently viewed areas stay available offline; light and dark theme</li>
+    <li>No account, no ads, no tracking</li>
+  </ul>
+  <p>Built with Flutter. Station data from Open Charge Map, map tiles by Stadia Maps, map data © OpenStreetMap contributors.</p>
+
+  <h2>Links</h2>
+  <ul>
+    <li><a href="https://play.google.com/store/apps/details?id=dev.fedchuk.plugly">Get Plugly on Google Play</a></li>
+    <li><a href="privacy-policy/">Privacy Policy</a></li>
+    <li><a href="https://fedchuk.dev">Developer: Maksym Fedchuk</a></li>
+    <li><a href="mailto:fedchuk.max@gmail.com">Contact the developer</a></li>
+  </ul>
+</section>
+
+<section id="fr" lang="fr">
+  <h1>Plugly</h1>
+  <p class="tagline">Bornes de recharge, filtrées pour votre voiture</p>
+  <p>Plugly affiche les bornes de recharge pour véhicules électriques sur une carte et ne garde que celles qui conviennent à votre voiture. Choisissez votre voiture une fois et Plugly sait quelles prises elle accepte. Filtrez par puissance et voyez combien de bornes correspondent avant d’appliquer le filtre.</p>
+  <ul>
+    <li>Carte des bornes avec regroupement, chargée au fil de vos déplacements sur la carte</li>
+    <li>Détails de la borne : prises, puissance, tarif, date de mise à jour des données</li>
+    <li>Itinéraire avec Google Maps ou Waze, favoris, recherche d’une ville ou d’une adresse</li>
+    <li>Les zones consultées récemment restent disponibles hors ligne ; thème clair et sombre</li>
+    <li>Sans compte, sans publicité, sans pistage</li>
+  </ul>
+  <p>Développée avec Flutter. Données des bornes : Open Charge Map, fonds de carte : Stadia Maps, données cartographiques © contributeurs OpenStreetMap.</p>
+
+  <h2>Liens</h2>
+  <ul>
+    <li><a href="https://play.google.com/store/apps/details?id=dev.fedchuk.plugly">Plugly sur Google Play</a></li>
+    <li><a href="privacy-policy/#fr">Politique de confidentialité</a></li>
+    <li><a href="https://fedchuk.dev/fr/">Développeur : Maksym Fedchuk</a></li>
+    <li><a href="mailto:fedchuk.max@gmail.com">Contacter le développeur</a></li>
+  </ul>
+</section>
+
+<section id="ru" lang="ru">
+  <h1>Plugly</h1>
+  <p class="tagline">Карта зарядных станций под ваш электромобиль</p>
+  <p>Plugly показывает зарядные станции для электромобилей на карте и оставляет только те, что подходят вашей машине. Выберите автомобиль один раз, и Plugly знает, какие разъёмы ему нужны. Фильтруйте по мощности и смотрите, сколько станций подходит, ещё до применения фильтра.</p>
+  <ul>
+    <li>Карта станций с кластеризацией, подгружается по мере движения карты</li>
+    <li>Детали станции: разъёмы, мощность, стоимость, дата обновления данных</li>
+    <li>Маршрут в Google Maps или Waze, избранное, поиск города или адреса</li>
+    <li>Недавно просмотренные районы доступны офлайн; светлая и тёмная тема</li>
+    <li>Без аккаунта, без рекламы, без слежки</li>
+  </ul>
+  <p>Сделано на Flutter. Данные о станциях: Open Charge Map, тайлы карты: Stadia Maps, картографические данные © участники OpenStreetMap.</p>
+
+  <h2>Ссылки</h2>
+  <ul>
+    <li><a href="https://play.google.com/store/apps/details?id=dev.fedchuk.plugly">Plugly в Google Play</a></li>
+    <li><a href="privacy-policy/#ru">Политика конфиденциальности</a></li>
+    <li><a href="https://fedchuk.dev/ru/">Разработчик: Максим Федчук</a></li>
+    <li><a href="mailto:fedchuk.max@gmail.com">Написать разработчику</a></li>
+  </ul>
+</section>
+
+<section id="uk" lang="uk">
+  <h1>Plugly</h1>
+  <p class="tagline">Мапа зарядних станцій під ваш електромобіль</p>
+  <p>Plugly показує зарядні станції для електромобілів на мапі й залишає лише ті, що підходять вашому авто. Оберіть автомобіль один раз, і Plugly знає, які роз’єми йому потрібні. Фільтруйте за потужністю й бачте, скільки станцій підходить, ще до застосування фільтра.</p>
+  <ul>
+    <li>Мапа станцій із кластеризацією, підвантажується під час руху мапи</li>
+    <li>Деталі станції: роз’єми, потужність, вартість, дата оновлення даних</li>
+    <li>Маршрут у Google Maps чи Waze, обране, пошук міста або адреси</li>
+    <li>Нещодавно переглянуті райони доступні офлайн; світла й темна тема</li>
+    <li>Без акаунта, без реклами, без стеження</li>
+  </ul>
+  <p>Зроблено на Flutter. Дані про станції: Open Charge Map, тайли мапи: Stadia Maps, картографічні дані © учасники OpenStreetMap.</p>
+
+  <h2>Посилання</h2>
+  <ul>
+    <li><a href="https://play.google.com/store/apps/details?id=dev.fedchuk.plugly">Plugly у Google Play</a></li>
+    <li><a href="privacy-policy/#uk">Політика конфіденційності</a></li>
+    <li><a href="https://fedchuk.dev/uk/">Розробник: Максим Федчук</a></li>
+    <li><a href="mailto:fedchuk.max@gmail.com">Написати розробнику</a></li>
+  </ul>
+</section>
+</body>
+</html>
