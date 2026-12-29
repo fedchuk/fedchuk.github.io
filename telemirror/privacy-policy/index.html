@@ -34,7 +34,7 @@
     </style>
 </head>
 <body>
-<p class="langs"><a href="#en">English</a><a href="#fr">Français</a><a href="#ru">Русский</a></p>
+<p class="langs"><a href="#en">English</a><a href="#fr">Français</a><a href="#de">Deutsch</a><a href="#it">Italiano</a><a href="#es">Español</a><a href="#uk">Українська</a><a href="#ru">Русский</a></p>
 
 <section id="en" lang="en">
   <h1>TeleMirror Privacy Policy</h1>
@@ -186,6 +186,310 @@
 
   <h2>12. Contact</h2>
   <p>Maksym Fedchuk — <a href="mailto:fedchuk.max@gmail.com">fedchuk.max@gmail.com</a></p>
+</section>
+
+<section id="de" lang="de">
+  <h1>Datenschutzerklärung von TeleMirror</h1>
+  <p class="updated">Gültig ab: 29. Dezember 2026</p>
+
+  <p>TeleMirror („die App“) zeigt den Bildschirm Ihres Android-Handys über Ihr WLAN zu Hause auf Ihrem Fernseher. Diese Erklärung beschreibt, welche Informationen die App verarbeitet und warum. Entwickelt wird die App von Maksym Fedchuk (Frankreich), der dafür verantwortlich ist („ich“).</p>
+
+  <h2>Kurzfassung</h2>
+  <ul>
+    <li>Bildschirm und Ton gehen direkt vom Handy an den Fernseher, den Sie auswählen. Sie werden nicht aufgezeichnet, nicht gespeichert und weder an mich noch an Google gesendet.</li>
+    <li>Das Mikrofon wird nicht verwendet.</li>
+    <li>Kein Konto, keine Anmeldung, keine Abfrage persönlicher Daten.</li>
+    <li>Die App zeigt Werbung über Google AdMob, nachdem Sie die Anzeige des Bildschirms beendet haben. Im EWR, im Vereinigten Königreich und in der Schweiz werden Sie zuerst um Ihre Einwilligung gebeten.</li>
+    <li>Wenn die App abstürzt oder ein Fernseher nicht mit ihr arbeiten will, wird ein technischer Bericht an Firebase Crashlytics gesendet, damit das Problem behoben werden kann.</li>
+  </ul>
+
+  <h2>1. Bildschirm und Ton</h2>
+  <p>Wenn Sie auf „Bildschirm zeigen“ tippen und im Android-Dialog zustimmen, sendet die App das Bild des Bildschirms und, sofern der Ton eingeschaltet ist, den Ton der Apps über das lokale Netzwerk an Ihren Fernseher. Beides ist unterwegs verschlüsselt. Der Fernseher zeigt alles, was auf dem Handy zu sehen ist, auch Benachrichtigungen und Nachrichten. Denken Sie daran, wer mitsehen kann. Die Übertragung endet, sobald Sie auf „Beenden“ tippen.</p>
+  <p>Um den Ton von Apps aufzunehmen, verlangt Android die Berechtigung zur Audioaufnahme. Die App nutzt sie nur für den Ton anderer Apps: Sie hört das Mikrofon nicht ab, und Anrufe werden nicht übertragen.</p>
+
+  <h2>2. Informationen an Ihren Fernseher</h2>
+  <p>Für die Verbindung sucht die App Fernseher in Ihrem lokalen Netzwerk und teilt dem Fernseher das Modell Ihres Handys, die Version der App und eine zufällige, von der App erzeugte Kennung mit. Wie der Fernseher damit umgeht, beschreibt sein Hersteller.</p>
+
+  <h2>3. Informationen, die nur auf Ihrem Gerät bleiben</h2>
+  <p>Die App speichert in ihrem privaten Speicher die Schlüssel der verbundenen Fernseher, die zufällige Kennung, die Toneinstellung und die vorherige Lautstärke des Handys. Sie sind nicht Teil von Sicherungen. Wenn Sie die App deinstallieren oder ihre Daten löschen, werden sie entfernt.</p>
+  <p>Außerdem hält die App ein technisches Protokoll im Arbeitsspeicher: Namen, Modelle und lokale Adressen der gefundenen Fernseher sowie die Schritte der Verbindung. Es verschwindet, wenn die App geschlossen wird. Es verlässt das Handy nur, wenn Sie es selbst über „Problem melden“ senden.</p>
+
+  <h2>4. Werbung (Google AdMob)</h2>
+  <p>Die App ist kostenlos und zeigt eine Vollbildanzeige, nachdem Sie die Anzeige des Bildschirms beendet haben. Solange Ihr Bildschirm auf dem Fernseher ist, wird keine Werbung gezeigt. Um Anzeigen auszuliefern, zu messen und Betrug zu verhindern, kann das Google Mobile Ads SDK Folgendes erfassen:</p>
+  <ul>
+    <li>die Werbe-ID des Geräts (die Sie in den Geräteeinstellungen zurücksetzen oder löschen können);</li>
+    <li>die IP-Adresse (zur Schätzung des ungefähren Standorts, etwa des Landes);</li>
+    <li>Informationen zu Gerät und App (Modell, Betriebssystem, Sprache, App-Version) und Diagnosedaten;</li>
+    <li>Interaktionen mit Anzeigen (Einblendungen, Klicks).</li>
+  </ul>
+  <p><strong>Einwilligung.</strong> Wenn Sie sich im Europäischen Wirtschaftsraum, im Vereinigten Königreich oder in der Schweiz befinden, zeigt die App das Einwilligungsformular von Google (Google User Messaging Platform), bevor Anzeigen angefordert werden. Sie können zustimmen, ablehnen oder einzelne Zwecke auswählen. Wenn Sie ablehnen, kann Google dennoch nicht personalisierte Anzeigen zeigen, die begrenzte Daten verwenden. Sie können Ihre Wahl jederzeit ändern: Tippen Sie auf dem Bildschirm mit Ihrem Fernseher auf „Das ist nicht mein Fernseher“ (oder „Mein Fernseher fehlt“) und dann auf „Werbeeinstellungen“. Wo Gesetze von US-Bundesstaaten es verlangen, werden die Widerspruchsmöglichkeiten auf demselben Weg angeboten.</p>
+  <p>Google ist für diese Daten eigenständig verantwortlich und verarbeitet sie nach eigenen Regeln: <a href="https://policies.google.com/privacy?hl=de">Datenschutzerklärung von Google</a> und <a href="https://policies.google.com/technologies/partner-sites?hl=de">Wie Google Informationen von Websites oder Apps verwendet, die Google-Dienste nutzen</a>.</p>
+
+  <h2>5. Technische Berichte (Firebase Crashlytics)</h2>
+  <p>Wenn die App abstürzt, sendet das Firebase Crashlytics SDK von Google einen Bericht: die Stelle im Code, das Gerätemodell, die Android-Version, freien Arbeitsspeicher und Speicherplatz, die App-Version, die Uhrzeit und eine zufällige Installations-ID.</p>
+  <p>Ein ähnlicher Bericht wird gesendet, wenn ein Fernseher die Verbindung ablehnt oder unerwartet antwortet. Er enthält zusätzlich das Modell des Fernsehers und die Liste der Funktionen, die er meldet. Daran ist zu erkennen, welche Fernseher noch unterstützt werden müssen. Der Name Ihres Fernsehers, der Code, Ihre Netzwerkadressen, Bild und Ton werden diesen Berichten nicht hinzugefügt.</p>
+  <p>Die Berichte werden 90 Tage aufbewahrt und nur zur Fehlerbehebung verwendet. Google verarbeitet diese Daten in meinem Auftrag: <a href="https://firebase.google.com/support/privacy?hl=de">Datenschutz und Sicherheit in Firebase</a>.</p>
+
+  <h2>6. Berechtigungen</h2>
+  <table>
+    <tr><th>Berechtigung</th><th>Wofür sie gebraucht wird</th></tr>
+    <tr><td>Bildschirm zeigen</td><td>Den Bildschirm an den Fernseher senden. Android fragt jedes Mal.</td></tr>
+    <tr><td>Audioaufnahme</td><td>Der Ton der Apps am Fernseher. Das Mikrofon wird nicht verwendet.</td></tr>
+    <tr><td>Geräte im lokalen Netzwerk</td><td>Den Fernseher finden und sich mit ihm verbinden.</td></tr>
+    <tr><td>Benachrichtigungen</td><td>Die Benachrichtigung mit der Schaltfläche „Beenden“.</td></tr>
+  </table>
+
+  <h2>7. Rechtsgrundlagen (DSGVO)</h2>
+  <table>
+    <tr><th>Zweck</th><th>Rechtsgrundlage</th></tr>
+    <tr><td>Anzeige Ihres Bildschirms auf dem Fernseher</td><td>Erbringung des von Ihnen gewünschten Dienstes (Art. 6 Abs. 1 lit. b DSGVO)</td></tr>
+    <tr><td>Personalisierte Werbung und Speicherung von bzw. Zugriff auf Informationen auf dem Gerät für Werbung</td><td>Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), die Sie jederzeit widerrufen können</td></tr>
+    <tr><td>Nicht personalisierte Werbung, Betrugsprävention, Anzeigenmessung</td><td>Berechtigtes Interesse an der Finanzierung einer kostenlosen App (Art. 6 Abs. 1 lit. f DSGVO) oder Einwilligung, wo das Gesetz sie verlangt</td></tr>
+    <tr><td>Technische Berichte (Firebase Crashlytics)</td><td>Berechtigtes Interesse an einer funktionierenden App (Art. 6 Abs. 1 lit. f DSGVO)</td></tr>
+  </table>
+
+  <h2>8. Weitergabe und Übermittlung ins Ausland</h2>
+  <p>Ich verkaufe Ihre Informationen nicht. Ich sehe nur technische Berichte und zusammengefasste Werbeberichte (Einnahmen). Die von AdMob und Crashlytics erfassten Informationen verarbeitet Google. Google kann sie außerhalb des EWR übermitteln, auch in die USA, mit den gesetzlich vorgeschriebenen Garantien (EU-US Data Privacy Framework und Standardvertragsklauseln).</p>
+
+  <h2>9. Kinder</h2>
+  <p>Die App richtet sich nicht an Kinder unter 13 Jahren, und ich erhebe nicht wissentlich Informationen von ihnen. Wenn Sie glauben, dass ein Kind die App so genutzt hat, dass seine Daten betroffen sind, schreiben Sie mir, und ich helfe.</p>
+
+  <h2>10. Ihre Rechte</h2>
+  <p>Je nach Wohnort haben Sie das Recht auf Auskunft, Berichtigung und Löschung Ihrer personenbezogenen Daten, auf Widerspruch gegen die Verarbeitung oder deren Einschränkung, auf Datenübertragbarkeit und auf Widerruf Ihrer Einwilligung. Die App hat keine Konten. Am einfachsten ist es daher, Ihre Werbeauswahl in der App zu ändern, die Werbe-ID in den Geräteeinstellungen zurückzusetzen oder zu löschen oder die App zu deinstallieren. Bei allem anderen schreiben Sie mir (siehe unten). Sie haben außerdem das Recht auf Beschwerde bei einer Datenschutzbehörde, zum Beispiel an Ihrem Wohnort oder bei der CNIL in Frankreich.</p>
+
+  <h2>11. Änderungen</h2>
+  <p>Wenn sich diese Erklärung ändert, wird die neue Fassung mit neuem Datum auf dieser Seite veröffentlicht. Wichtige Änderungen werden auch auf der Store-Seite der App angekündigt.</p>
+
+  <h2>12. Kontakt</h2>
+  <p>Maksym Fedchuk — <a href="mailto:fedchuk.max@gmail.com">fedchuk.max@gmail.com</a></p>
+</section>
+
+<section id="it" lang="it">
+  <h1>Informativa sulla privacy di TeleMirror</h1>
+  <p class="updated">In vigore dal: 29 dicembre 2026</p>
+
+  <p>TeleMirror («l’app») mostra lo schermo del tuo telefono Android sulla TV tramite il Wi-Fi di casa. Questa informativa spiega quali informazioni tratta l’app e perché. L’app è sviluppata da Maksym Fedchuk (Francia), che ne è responsabile («io»).</p>
+
+  <h2>In breve</h2>
+  <ul>
+    <li>Lo schermo e l’audio vanno direttamente dal telefono alla TV che scegli. Non vengono registrati, né salvati, né inviati a me o a Google.</li>
+    <li>Il microfono non viene usato.</li>
+    <li>Nessun account, nessun accesso, nessuna richiesta di dati personali.</li>
+    <li>L’app mostra annunci tramite Google AdMob dopo che hai smesso di mostrare lo schermo. Nel SEE, nel Regno Unito e in Svizzera ti viene chiesto prima il consenso.</li>
+    <li>Se l’app si blocca, o se una TV si rifiuta di funzionare con l’app, un rapporto tecnico viene inviato a Firebase Crashlytics per correggere il problema.</li>
+  </ul>
+
+  <h2>1. Lo schermo e l’audio</h2>
+  <p>Quando tocchi «Mostra lo schermo» e accetti nella finestra di Android, l’app invia alla TV, tramite la rete locale, l’immagine dello schermo e, se lasci attivo l’audio, il suono delle app. Entrambi sono cifrati durante il percorso. La TV mostra tutto ciò che appare sul telefono, comprese notifiche e messaggi: tieni presente chi può vederlo. La trasmissione termina appena tocchi «Interrompi».</p>
+  <p>Per registrare l’audio delle app, Android chiede l’autorizzazione a registrare l’audio. L’app la usa solo per il suono delle altre app: non ascolta il microfono e non trasmette le chiamate.</p>
+
+  <h2>2. Informazioni inviate alla TV</h2>
+  <p>Per collegarsi, l’app cerca le TV sulla rete locale e comunica alla TV il modello del telefono, la versione dell’app e un identificatore casuale creato dall’app. Come la TV tratta queste informazioni è descritto dal suo produttore.</p>
+
+  <h2>3. Informazioni conservate solo sul dispositivo</h2>
+  <p>L’app conserva nella propria memoria privata le chiavi delle TV collegate, l’identificatore casuale, l’impostazione dell’audio e il volume precedente del telefono. Non fanno parte dei backup. Disinstallando l’app o cancellandone i dati, vengono eliminate.</p>
+  <p>L’app tiene inoltre in memoria un registro tecnico: nomi, modelli e indirizzi locali delle TV trovate e i passaggi del collegamento. Scompare quando l’app viene chiusa. Lascia il telefono solo se lo invii tu con «Segnala un problema».</p>
+
+  <h2>4. Pubblicità (Google AdMob)</h2>
+  <p>L’app è gratuita e mostra un annuncio a schermo intero dopo che hai smesso di mostrare lo schermo. Mentre lo schermo è sulla TV non viene mostrato alcun annuncio. Per mostrare gli annunci, misurarli e prevenire le frodi, l’SDK Google Mobile Ads può raccogliere:</p>
+  <ul>
+    <li>l’ID pubblicità del dispositivo (che puoi reimpostare o eliminare nelle impostazioni del dispositivo);</li>
+    <li>l’indirizzo IP (usato per stimare la posizione generica, come il paese);</li>
+    <li>informazioni sul dispositivo e sull’app (modello, sistema operativo, lingua, versione dell’app) e dati diagnostici;</li>
+    <li>le interazioni con gli annunci (visualizzazioni, clic).</li>
+  </ul>
+  <p><strong>Consenso.</strong> Se ti trovi nello Spazio economico europeo, nel Regno Unito o in Svizzera, l’app mostra il modulo di consenso di Google (Google User Messaging Platform) prima di richiedere gli annunci. Puoi accettare, rifiutare o scegliere singole finalità. Se rifiuti, Google può comunque mostrare annunci non personalizzati, che usano dati limitati. Puoi cambiare la scelta in qualsiasi momento: nella schermata con la tua TV tocca «Questa non è la mia TV» (o «La mia TV non c’è»), poi «Impostazioni degli annunci». Dove lo richiedono le leggi di alcuni Stati USA, le opzioni di rifiuto sono offerte allo stesso modo.</p>
+  <p>Google è titolare autonomo del trattamento di questi dati e li tratta secondo le proprie norme: <a href="https://policies.google.com/privacy?hl=it">Norme sulla privacy di Google</a> e <a href="https://policies.google.com/technologies/partner-sites?hl=it">Come Google utilizza le informazioni dei siti o delle app che usano i suoi servizi</a>.</p>
+
+  <h2>5. Rapporti tecnici (Firebase Crashlytics)</h2>
+  <p>Quando l’app si blocca, l’SDK Firebase Crashlytics, fornito da Google, invia un rapporto: il punto del codice, il modello del dispositivo, la versione di Android, la memoria e lo spazio liberi, la versione dell’app, l’ora e un ID di installazione casuale.</p>
+  <p>Un rapporto simile viene inviato quando una TV rifiuta il collegamento o risponde in modo inatteso. Contiene anche il modello della TV e l’elenco delle funzioni che dichiara: così si capisce quali TV vanno supportate. Il nome della tua TV, il codice, gli indirizzi di rete, l’immagine e l’audio non vengono aggiunti a questi rapporti.</p>
+  <p>I rapporti sono conservati per 90 giorni e servono solo a correggere i problemi. Google tratta questi dati per mio conto: <a href="https://firebase.google.com/support/privacy?hl=it">Privacy e sicurezza in Firebase</a>.</p>
+
+  <h2>6. Autorizzazioni</h2>
+  <table>
+    <tr><th>Autorizzazione</th><th>A cosa serve</th></tr>
+    <tr><td>Mostrare lo schermo</td><td>Inviare lo schermo alla TV. Android lo chiede ogni volta.</td></tr>
+    <tr><td>Registrazione audio</td><td>L’audio delle app sulla TV. Il microfono non viene usato.</td></tr>
+    <tr><td>Dispositivi sulla rete locale</td><td>Trovare la TV e collegarsi.</td></tr>
+    <tr><td>Notifiche</td><td>La notifica con il pulsante «Interrompi».</td></tr>
+  </table>
+
+  <h2>7. Basi giuridiche (GDPR)</h2>
+  <table>
+    <tr><th>Finalità</th><th>Base giuridica</th></tr>
+    <tr><td>Mostrare il tuo schermo sulla TV</td><td>Fornitura del servizio che richiedi (art. 6, par. 1, lett. b GDPR)</td></tr>
+    <tr><td>Annunci personalizzati e archiviazione o accesso a informazioni sul dispositivo per la pubblicità</td><td>Il tuo consenso (art. 6, par. 1, lett. a GDPR), che puoi revocare in qualsiasi momento</td></tr>
+    <tr><td>Annunci non personalizzati, prevenzione delle frodi, misurazione degli annunci</td><td>Interesse legittimo a finanziare un’app gratuita (art. 6, par. 1, lett. f GDPR), o consenso dove la legge lo richiede</td></tr>
+    <tr><td>Rapporti tecnici (Firebase Crashlytics)</td><td>Interesse legittimo a offrire un’app che funziona (art. 6, par. 1, lett. f GDPR)</td></tr>
+  </table>
+
+  <h2>8. Condivisione e trasferimenti internazionali</h2>
+  <p>Non vendo le tue informazioni. Vedo solo i rapporti tecnici e i rapporti pubblicitari aggregati (ricavi). Le informazioni raccolte da AdMob e Crashlytics sono trattate da Google, che può trasferirle fuori dal SEE, anche negli Stati Uniti, con le garanzie previste dalla legge (EU-US Data Privacy Framework e clausole contrattuali tipo).</p>
+
+  <h2>9. Minori</h2>
+  <p>L’app non è rivolta ai minori di 13 anni e non raccolgo consapevolmente informazioni su di loro. Se ritieni che un bambino abbia usato l’app in un modo che riguarda i suoi dati, scrivimi e ti aiuterò.</p>
+
+  <h2>10. I tuoi diritti</h2>
+  <p>A seconda di dove vivi, hai il diritto di accedere ai tuoi dati personali, di rettificarli o cancellarli, di opporti al trattamento o limitarlo, alla portabilità dei dati e di revocare il consenso. L’app non ha account, quindi la via più semplice è: cambiare le scelte sugli annunci nell’app, reimpostare o eliminare l’ID pubblicità nelle impostazioni del dispositivo, o disinstallare l’app. Per tutto il resto scrivimi (vedi sotto). Hai anche il diritto di presentare un reclamo a un’autorità per la protezione dei dati, per esempio il Garante in Italia o la CNIL in Francia.</p>
+
+  <h2>11. Modifiche</h2>
+  <p>Se questa informativa cambia, la nuova versione sarà pubblicata su questa pagina con una nuova data. Le modifiche importanti saranno annunciate anche nella scheda dell’app nello store.</p>
+
+  <h2>12. Contatti</h2>
+  <p>Maksym Fedchuk — <a href="mailto:fedchuk.max@gmail.com">fedchuk.max@gmail.com</a></p>
+</section>
+
+<section id="es" lang="es">
+  <h1>Política de privacidad de TeleMirror</h1>
+  <p class="updated">En vigor desde: 29 de diciembre de 2026</p>
+
+  <p>TeleMirror («la aplicación») muestra la pantalla de tu teléfono Android en la tele por el Wi-Fi de casa. Esta política explica qué información trata la aplicación y por qué. La desarrolla Maksym Fedchuk (Francia), que es su responsable («yo»).</p>
+
+  <h2>En resumen</h2>
+  <ul>
+    <li>La pantalla y el sonido van directamente del teléfono a la tele que eliges. No se graban, no se guardan y no se envían ni a mí ni a Google.</li>
+    <li>El micrófono no se usa.</li>
+    <li>Sin cuenta, sin inicio de sesión y sin pedir datos personales.</li>
+    <li>La aplicación muestra anuncios a través de Google AdMob después de que dejas de mostrar la pantalla. En el EEE, el Reino Unido y Suiza se te pide antes el consentimiento.</li>
+    <li>Si la aplicación falla, o si una tele se niega a funcionar con ella, se envía un informe técnico a Firebase Crashlytics para poder corregir el problema.</li>
+  </ul>
+
+  <h2>1. La pantalla y el sonido</h2>
+  <p>Cuando tocas «Mostrar mi pantalla» y aceptas en la ventana de Android, la aplicación envía a la tele, por la red local, la imagen de la pantalla y, si dejas el sonido activado, el sonido de las aplicaciones. Ambos van cifrados por el camino. La tele muestra todo lo que aparece en el teléfono, incluidas las notificaciones y los mensajes, así que ten en cuenta quién puede verlo. La transmisión termina en cuanto tocas «Detener».</p>
+  <p>Para grabar el sonido de las aplicaciones, Android pide permiso para grabar audio. La aplicación lo usa solo para el sonido de otras aplicaciones: no escucha el micrófono y no transmite las llamadas.</p>
+
+  <h2>2. Información que recibe la tele</h2>
+  <p>Para conectarse, la aplicación busca teles en la red local y comunica a la tele el modelo del teléfono, la versión de la aplicación y un identificador aleatorio creado por la aplicación. El fabricante de la tele explica cómo trata esa información.</p>
+
+  <h2>3. Información que se guarda solo en el dispositivo</h2>
+  <p>La aplicación guarda en su almacenamiento privado las claves de las teles conectadas, el identificador aleatorio, el ajuste del sonido y el volumen anterior del teléfono. No se incluyen en las copias de seguridad. Se eliminan al desinstalar la aplicación o borrar sus datos.</p>
+  <p>La aplicación mantiene además en memoria un registro técnico: nombres, modelos y direcciones locales de las teles encontradas y los pasos de la conexión. Desaparece al cerrar la aplicación. Solo sale del teléfono si lo envías tú con «Informar de un problema».</p>
+
+  <h2>4. Publicidad (Google AdMob)</h2>
+  <p>La aplicación es gratuita y muestra un anuncio a pantalla completa después de que dejas de mostrar la pantalla. Mientras tu pantalla está en la tele no se muestran anuncios. Para mostrar los anuncios, medirlos y evitar el fraude, el SDK de Google Mobile Ads puede recoger:</p>
+  <ul>
+    <li>el identificador de publicidad del dispositivo (que puedes restablecer o eliminar en los ajustes del dispositivo);</li>
+    <li>la dirección IP (para estimar la ubicación general, como el país);</li>
+    <li>información del dispositivo y de la aplicación (modelo, sistema operativo, idioma, versión de la aplicación) y datos de diagnóstico;</li>
+    <li>las interacciones con los anuncios (visualizaciones, clics).</li>
+  </ul>
+  <p><strong>Consentimiento.</strong> Si estás en el Espacio Económico Europeo, el Reino Unido o Suiza, la aplicación muestra el formulario de consentimiento de Google (Google User Messaging Platform) antes de pedir anuncios. Puedes aceptar, rechazar o elegir finalidades concretas. Si rechazas, Google puede mostrar igualmente anuncios no personalizados, que usan datos limitados. Puedes cambiar tu elección en cualquier momento: en la pantalla con tu tele toca «Esta no es mi tele» (o «Mi tele no está aquí») y luego «Ajustes de anuncios». Donde lo exigen las leyes de algunos estados de EE. UU., las opciones de exclusión se ofrecen del mismo modo.</p>
+  <p>Google es responsable independiente de estos datos y los trata según sus propias normas: <a href="https://policies.google.com/privacy?hl=es">Política de Privacidad de Google</a> y <a href="https://policies.google.com/technologies/partner-sites?hl=es">Cómo utiliza Google la información de los sitios web o las aplicaciones que usan sus servicios</a>.</p>
+
+  <h2>5. Informes técnicos (Firebase Crashlytics)</h2>
+  <p>Cuando la aplicación falla, el SDK de Firebase Crashlytics, de Google, envía un informe: el lugar del código, el modelo del dispositivo, la versión de Android, la memoria y el almacenamiento libres, la versión de la aplicación, la hora y un identificador de instalación aleatorio.</p>
+  <p>Se envía un informe parecido cuando una tele rechaza la conexión o responde de forma inesperada. Incluye además el modelo de la tele y la lista de funciones que anuncia, lo que permite saber qué teles hay que añadir. El nombre de tu tele, el código, tus direcciones de red, la imagen y el sonido no se añaden a estos informes.</p>
+  <p>Los informes se conservan 90 días y solo se usan para corregir problemas. Google trata estos datos por encargo mío: <a href="https://firebase.google.com/support/privacy?hl=es">Privacidad y seguridad en Firebase</a>.</p>
+
+  <h2>6. Permisos</h2>
+  <table>
+    <tr><th>Permiso</th><th>Para qué sirve</th></tr>
+    <tr><td>Mostrar la pantalla</td><td>Enviar la pantalla a la tele. Android lo pregunta cada vez.</td></tr>
+    <tr><td>Grabar audio</td><td>El sonido de las aplicaciones en la tele. El micrófono no se usa.</td></tr>
+    <tr><td>Dispositivos de la red local</td><td>Encontrar la tele y conectarse a ella.</td></tr>
+    <tr><td>Notificaciones</td><td>La notificación con el botón «Detener».</td></tr>
+  </table>
+
+  <h2>7. Bases jurídicas (RGPD)</h2>
+  <table>
+    <tr><th>Finalidad</th><th>Base jurídica</th></tr>
+    <tr><td>Mostrar tu pantalla en la tele</td><td>Prestación del servicio que solicitas (art. 6.1.b RGPD)</td></tr>
+    <tr><td>Anuncios personalizados y almacenamiento o acceso a información en el dispositivo con fines publicitarios</td><td>Tu consentimiento (art. 6.1.a RGPD), que puedes retirar en cualquier momento</td></tr>
+    <tr><td>Anuncios no personalizados, prevención del fraude, medición de anuncios</td><td>Interés legítimo en financiar una aplicación gratuita (art. 6.1.f RGPD), o consentimiento cuando la ley lo exige</td></tr>
+    <tr><td>Informes técnicos (Firebase Crashlytics)</td><td>Interés legítimo en ofrecer una aplicación que funcione (art. 6.1.f RGPD)</td></tr>
+  </table>
+
+  <h2>8. Cesión y transferencias internacionales</h2>
+  <p>No vendo tu información. Solo veo los informes técnicos y los informes publicitarios agregados (ingresos). La información recogida por AdMob y Crashlytics la trata Google, que puede transferirla fuera del EEE, incluso a Estados Unidos, con las garantías que exige la ley (Marco de Privacidad de Datos UE-EE. UU. y cláusulas contractuales tipo).</p>
+
+  <h2>9. Menores</h2>
+  <p>La aplicación no está dirigida a menores de 13 años y no recojo a sabiendas información sobre ellos. Si crees que un menor ha usado la aplicación de una forma que afecta a sus datos, escríbeme y te ayudaré.</p>
+
+  <h2>10. Tus derechos</h2>
+  <p>Según dónde vivas, tienes derecho a acceder a tus datos personales, a rectificarlos o suprimirlos, a oponerte a su tratamiento o limitarlo, a la portabilidad de los datos y a retirar el consentimiento. La aplicación no tiene cuentas, así que lo más sencillo es: cambiar tu elección de anuncios en la aplicación, restablecer o eliminar el identificador de publicidad en los ajustes del dispositivo, o desinstalar la aplicación. Para todo lo demás, escríbeme (ver abajo). También tienes derecho a reclamar ante una autoridad de protección de datos, por ejemplo la AEPD en España o la CNIL en Francia.</p>
+
+  <h2>11. Cambios</h2>
+  <p>Si esta política cambia, la nueva versión se publicará en esta página con una nueva fecha. Los cambios importantes se anunciarán también en la ficha de la aplicación en la tienda.</p>
+
+  <h2>12. Contacto</h2>
+  <p>Maksym Fedchuk — <a href="mailto:fedchuk.max@gmail.com">fedchuk.max@gmail.com</a></p>
+</section>
+
+<section id="uk" lang="uk">
+  <h1>Політика конфіденційності TeleMirror</h1>
+  <p class="updated">Дата набрання чинності: 29 грудня 2026 р.</p>
+
+  <p>TeleMirror («застосунок») показує екран вашого телефона Android на телевізорі через домашній Wi-Fi. Ця політика пояснює, які дані обробляє застосунок і навіщо. Застосунок розроблено Максимом Федчуком (Франція), який за нього відповідає («я»).</p>
+
+  <h2>Коротко</h2>
+  <ul>
+    <li>Екран і звук ідуть із телефона прямо на вибраний вами телевізор. Вони не записуються, не зберігаються й не надсилаються ні мені, ні Google.</li>
+    <li>Мікрофон не використовується.</li>
+    <li>Немає облікового запису й входу, особисті дані не запитуються.</li>
+    <li>Застосунок показує рекламу через Google AdMob після того, як ви зупинили показ екрана. У ЄЕЗ, Великій Британії та Швейцарії спочатку запитується згода.</li>
+    <li>Якщо застосунок впаде або телевізор відмовиться з ним працювати, технічний звіт надсилається до Firebase Crashlytics, щоб помилку можна було виправити.</li>
+  </ul>
+
+  <h2>1. Екран і звук</h2>
+  <p>Коли ви натискаєте «Показати екран» і погоджуєтеся у вікні Android, застосунок надсилає на телевізор через локальну мережу зображення екрана і, якщо звук увімкнено, звук застосунків. Дорогою вони зашифровані. Телевізор показує все, що є на телефоні, зокрема сповіщення й повідомлення, тож пам’ятайте, хто може це побачити. Передавання припиняється, щойно ви натиснете «Зупинити».</p>
+  <p>Щоб записувати звук застосунків, Android просить дозвіл на запис аудіо. Застосунок використовує його лише для звуку інших застосунків: мікрофон він не слухає, дзвінки не передаються.</p>
+
+  <h2>2. Дані, які отримує телевізор</h2>
+  <p>Для підключення застосунок шукає телевізори у вашій локальній мережі й повідомляє телевізору модель телефона, версію застосунку та випадковий ідентифікатор, створений застосунком. Як телевізор поводиться з цими даними, описує його виробник.</p>
+
+  <h2>3. Дані, що зберігаються лише на пристрої</h2>
+  <p>Застосунок зберігає у своєму приватному сховищі ключі телевізорів, до яких ви підключалися, випадковий ідентифікатор, налаштування звуку та попередню гучність телефона. До резервних копій вони не потрапляють. Видалення застосунку або очищення його даних видаляє їх.</p>
+  <p>Також застосунок тримає в пам’яті технічний журнал: назви, моделі й локальні адреси знайдених телевізорів і кроки підключення. Він зникає, коли застосунок закрито. З телефона він потрапляє назовні, лише якщо ви самі надішлете його через «Повідомити про проблему».</p>
+
+  <h2>4. Реклама (Google AdMob)</h2>
+  <p>Застосунок безкоштовний і показує повноекранну рекламу після зупинки показу. Доки ваш екран на телевізорі, реклама не показується. Щоб показувати рекламу, враховувати її та запобігати шахрайству, Google Mobile Ads SDK може збирати:</p>
+  <ul>
+    <li>рекламний ідентифікатор пристрою (його можна скинути або видалити в налаштуваннях пристрою);</li>
+    <li>IP-адресу (за нею визначається приблизне місцезнаходження, наприклад країна);</li>
+    <li>відомості про пристрій і застосунок (модель, операційна система, мова, версія застосунку) та діагностичні дані;</li>
+    <li>дії з рекламою (покази, натискання).</li>
+  </ul>
+  <p><strong>Згода.</strong> Якщо ви в Європейській економічній зоні, Великій Британії або Швейцарії, застосунок показує форму згоди Google (Google User Messaging Platform) до запиту реклами. Ви можете погодитися, відмовитися або вибрати окремі цілі. У разі відмови Google однаково може показувати неперсоналізовану рекламу, яка використовує обмежені дані. Змінити вибір можна будь-коли: на екрані з телевізором натисніть «Це не мій телевізор» (або «Мого телевізора немає»), потім «Налаштування реклами». Там, де цього вимагають закони штатів США, варіанти відмови пропонуються так само.</p>
+  <p>Google є самостійним контролером цих даних і обробляє їх за власними правилами: <a href="https://policies.google.com/privacy?hl=uk">Політика конфіденційності Google</a> і <a href="https://policies.google.com/technologies/partner-sites?hl=uk">Як Google використовує дані сайтів і застосунків, що користуються його сервісами</a>.</p>
+
+  <h2>5. Технічні звіти (Firebase Crashlytics)</h2>
+  <p>Коли застосунок падає, Firebase Crashlytics SDK від Google надсилає звіт: місце в коді, де стався збій, модель пристрою, версію Android, вільну пам’ять і місце, версію застосунку, час і випадковий ідентифікатор встановлення.</p>
+  <p>Схожий звіт надсилається, коли телевізор відхиляє підключення або відповідає неочікувано. У ньому є ще модель телевізора та список функцій, про які він повідомляє: за ними видно, які телевізори потрібно підтримати. Назва вашого телевізора, код, мережеві адреси, зображення та звук до цих звітів не додаються.</p>
+  <p>Звіти зберігаються 90 днів і потрібні лише для виправлення помилок. Google обробляє ці дані за моїм дорученням: <a href="https://firebase.google.com/support/privacy?hl=uk">Конфіденційність і безпека Firebase</a>.</p>
+
+  <h2>6. Дозволи</h2>
+  <table>
+    <tr><th>Дозвіл</th><th>Навіщо потрібен</th></tr>
+    <tr><td>Показ екрана</td><td>Передати екран на телевізор. Android запитує щоразу.</td></tr>
+    <tr><td>Запис аудіо</td><td>Звук застосунків на телевізорі. Мікрофон не використовується.</td></tr>
+    <tr><td>Пристрої в локальній мережі</td><td>Знайти телевізор і підключитися до нього.</td></tr>
+    <tr><td>Сповіщення</td><td>Сповіщення з кнопкою «Зупинити».</td></tr>
+  </table>
+
+  <h2>7. Правові підстави (GDPR)</h2>
+  <table>
+    <tr><th>Мета</th><th>Підстава</th></tr>
+    <tr><td>Показ екрана на телевізорі</td><td>Надання послуги, про яку ви просите (ст. 6(1)(b) GDPR)</td></tr>
+    <tr><td>Персоналізована реклама та зберігання інформації на пристрої або доступ до неї для реклами</td><td>Ваша згода (ст. 6(1)(a) GDPR), яку можна відкликати будь-коли</td></tr>
+    <tr><td>Неперсоналізована реклама, запобігання шахрайству, облік реклами</td><td>Законний інтерес у фінансуванні безкоштовного застосунку (ст. 6(1)(f) GDPR) або згода, де її вимагає закон</td></tr>
+    <tr><td>Технічні звіти (Firebase Crashlytics)</td><td>Законний інтерес у тому, щоб застосунок працював (ст. 6(1)(f) GDPR)</td></tr>
+  </table>
+
+  <h2>8. Передання даних і міжнародні передання</h2>
+  <p>Я не продаю ваші дані. Я бачу лише технічні звіти та загальні звіти про рекламу (дохід). Дані, зібрані AdMob і Crashlytics, обробляє Google, який може передавати їх за межі ЄЕЗ, зокрема до США, з гарантіями, яких вимагає закон (EU–US Data Privacy Framework і стандартні договірні умови).</p>
+
+  <h2>9. Діти</h2>
+  <p>Застосунок не призначений для дітей до 13 років, і я свідомо не збираю їхні дані. Якщо ви вважаєте, що дитина користувалася застосунком так, що це стосується її даних, зв’яжіться зі мною, і я допоможу.</p>
+
+  <h2>10. Ваші права</h2>
+  <p>Залежно від місця проживання ви маєте право отримати доступ до своїх персональних даних, виправити або видалити їх, заперечити проти обробки чи обмежити її, право на перенесення даних і на відкликання згоди. Облікових записів у застосунку немає, тож найпростіше: змінити вибір щодо реклами в застосунку, скинути або видалити рекламний ідентифікатор у налаштуваннях пристрою чи видалити застосунок. З інших питань пишіть мені (див. нижче). Ви також маєте право подати скаргу до органу із захисту даних, наприклад до CNIL у Франції.</p>
+
+  <h2>11. Зміни</h2>
+  <p>Якщо політика зміниться, нову версію буде опубліковано на цій сторінці з новою датою набрання чинності. Про суттєві зміни також буде сказано на сторінці застосунку в магазині.</p>
+
+  <h2>12. Контакти</h2>
+  <p>Максим Федчук — <a href="mailto:fedchuk.max@gmail.com">fedchuk.max@gmail.com</a></p>
 </section>
 
 <section id="ru" lang="ru">
